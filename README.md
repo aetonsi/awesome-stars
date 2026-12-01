@@ -319,6 +319,7 @@
 
 - [ntdevlabs/nano11](https://github.com/ntdevlabs/nano11) - Script to build possibly the most trimmed-down Windows 11 experience.
 - [ScoopInstaller/Scoop](https://github.com/ScoopInstaller/Scoop) - A command-line installer for Windows.
+- [farag2/Install-Office](https://github.com/farag2/Install-Office) - Download Microsoft 365 (Office 365) & Microsoft Office 2024 LTSC
 - [YerongAI/Office-Tool](https://github.com/YerongAI/Office-Tool) - Office Tool Plus localization projects.
 - [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) - Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
 - [AnderssonPeter/PowerType](https://github.com/AnderssonPeter/PowerType) - Autocomplete for PowerShell
@@ -407,7 +408,6 @@
 ## VBScript 
 
 - [abbodi1406/BatUtil](https://github.com/abbodi1406/BatUtil) - Collection of batch scripts utilities for Windows
-- [farag2/Install-Office](https://github.com/farag2/Install-Office) - Download Microsoft 365 (Office 365) & Microsoft Office 2024 LTSC
 
 ## Visual Basic .NET 
 
